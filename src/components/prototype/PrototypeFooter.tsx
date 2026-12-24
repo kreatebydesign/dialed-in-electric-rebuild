@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   BUSINESS_EMAIL,
@@ -11,7 +12,7 @@ export default function PrototypeFooter() {
 
   return (
     <footer>
-      <div className="proto-footer-bar">
+      <div className="proto-footer-bar items-start min-[961px]:items-center">
         <span>DIALED IN ELECTRIC INC. · ROSEBURG, OREGON</span>
         <a
           href={`tel:${BUSINESS_PHONE_TEL}`}
@@ -31,6 +32,22 @@ export default function PrototypeFooter() {
           {BUSINESS_EMAIL}
         </a>
         <span>OREGON CCB #228668</span>
+        <a
+          href="https://www.bbb.org/us/or/roseburg/profile/general-contractor/dialed-in-electric-inc-1296-1000096705"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-block w-fit shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+          aria-label="Verify Dialed In Electric’s BBB accreditation (opens in a new tab)"
+        >
+          <Image
+            src="/brand/bbb-accredited-business.svg"
+            alt="BBB Accredited Business"
+            width={176}
+            height={67}
+            className="h-auto w-[176px]"
+            unoptimized
+          />
+        </a>
         <Link href="/privacy" className="hover:text-white transition-colors">
           Privacy
         </Link>
