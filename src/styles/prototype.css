@@ -152,7 +152,7 @@
 }
 
 .proto-hero h1 {
-  font-size: clamp(78px, 11.8vw, 190px);
+  font-size: clamp(3rem, 9vw, 9rem);
   line-height: 0.79;
   margin: 24px 0 26px;
   max-width: 950px;
@@ -884,7 +884,7 @@
 }
 
 .proto-closing h2 {
-  font-size: clamp(85px, 12vw, 175px);
+  font-size: clamp(3.25rem, 8.5vw, 7.875rem);
   line-height: 0.79;
   margin: 22px 0 0;
 }
@@ -902,6 +902,10 @@
   font-weight: 700;
   display: block;
   margin: 25px 0;
+}
+
+.proto-closing .proto-phone-big {
+  font-size: clamp(2.25rem, 4.2vw, 3.875rem);
 }
 
 .proto-phone-big__label {
