@@ -32,22 +32,38 @@ export default function PrototypeFooter() {
           {BUSINESS_EMAIL}
         </a>
         <span>OREGON CCB #228668</span>
-        <a
-          href="https://www.bbb.org/us/or/roseburg/profile/general-contractor/dialed-in-electric-inc-1296-1000096705"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-block w-fit shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-          aria-label="Verify Dialed In Electric’s BBB accreditation (opens in a new tab)"
-        >
-          <Image
-            src="/brand/bbb-accredited-business.svg"
-            alt="BBB Accredited Business"
-            width={176}
-            height={67}
-            className="h-auto w-[176px]"
-            unoptimized
-          />
-        </a>
+        <div className="flex max-w-full flex-wrap items-center gap-4">
+          <a
+            href="https://www.bbb.org/us/or/roseburg/profile/general-contractor/dialed-in-electric-inc-1296-1000096705"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block w-fit shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+            aria-label="Verify Dialed In Electric’s BBB accreditation (opens in a new tab)"
+          >
+            <Image
+              src="/brand/bbb-accredited-business.svg"
+              alt="BBB Accredited Business"
+              width={176}
+              height={67}
+              className="h-auto w-[176px]"
+              unoptimized
+            />
+          </a>
+          <Link
+            href="/generators"
+            className="inline-block w-fit shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+            aria-label="Generac Authorized Dealer — explore generator installation"
+          >
+            <Image
+              src="/brand/generac-authorized-dealer.webp"
+              alt="Generac Authorized Dealer"
+              width={140}
+              height={70}
+              className="h-auto w-[140px]"
+              unoptimized
+            />
+          </Link>
+        </div>
         <Link href="/privacy" className="hover:text-white transition-colors">
           Privacy
         </Link>
